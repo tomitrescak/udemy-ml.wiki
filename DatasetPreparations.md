@@ -55,3 +55,11 @@ We need to scale the features to the same Euclidean space so that their big diff
 
 <img width="645" alt="screen shot 2017-12-10 at 4 46 30 pm" src="https://user-images.githubusercontent.com/2682705/33802363-ce391e30-ddc9-11e7-8ee4-737f0771b6f2.png">
 
+```python
+from sklearn.preprocessing import StandardScaler
+sc_X = StandardScaler()
+X_train = sc_X.fit_transform(X_train)
+X_test = sc_X.transform(X_test)
+sc_y = StandardScaler()
+y_train = sc_y.fit_transform(y_train)
+```
