@@ -1,3 +1,4 @@
 Notes from the course
 
-[Dataset Preparations](DatasetPreparations)
+1. [Dataset Preparations](DatasetPreparations)
+2. [Regression](Regression)
