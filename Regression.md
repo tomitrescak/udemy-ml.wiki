@@ -16,3 +16,10 @@ Common Method for achieving linear regression
 
 <img width="907" alt="screen shot 2017-12-10 at 6 53 25 pm" src="https://user-images.githubusercontent.com/2682705/33803082-7e71b7a6-dddb-11e7-938f-26cf92f1d83d.png">
 
+#### Multiple Linear Regression and Polynomial Regression
+
+[Step-by-step-Blueprints-For-Building-Models.pdf](https://github.com/tomitrescak/udemy-ml/files/1566687/Step-by-step-Blueprints-For-Building-Models.pdf)
+
+<img width="1026" alt="screen shot 2017-12-18 at 4 10 12 pm" src="https://user-images.githubusercontent.com/2682705/34090882-3eb94faa-e40e-11e7-9644-304c36436624.png">
+
+
