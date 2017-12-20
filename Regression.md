@@ -49,3 +49,9 @@ More robust, less susceptible to dataset changes
 ## Regression Performance
 
 <img width="1093" alt="screen shot 2017-12-20 at 10 51 40 am" src="https://user-images.githubusercontent.com/2682705/34184426-d3337c94-e573-11e7-822f-fc87cac571e6.png">
+
+This helps us to detect how many regressors (independent variables) should we use
+
+<img width="1175" alt="screen shot 2017-12-20 at 11 03 42 am" src="https://user-images.githubusercontent.com/2682705/34184739-78bf450c-e575-11e7-96d0-7f4ecb92315c.png">
+
+<img width="904" alt="screen shot 2017-12-20 at 11 05 40 am" src="https://user-images.githubusercontent.com/2682705/34184791-c06aa7ac-e575-11e7-9f85-00884e700e09.png">
