@@ -2,8 +2,13 @@ Notes from the course
 
 # Helpers
 
+```
 %matplotlib inline
 %matplotlib tk
+
+np.set_printoptions(suppress=True, precision=2)
+```
+
 
 # TOC
 
