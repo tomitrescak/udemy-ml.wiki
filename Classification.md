@@ -1,6 +1,7 @@
 # Performance
 
 <img width="904" alt="screen shot 2017-12-20 at 11 05 40 am" src="https://user-images.githubusercontent.com/2682705/34184791-c06aa7ac-e575-11e7-9f85-00884e700e09.png">
+
 [Classification-Pros-Cons.pdf](https://github.com/tomitrescak/udemy-ml/files/1573749/Classification-Pros-Cons.pdf)
 
 # Logistic Regression
