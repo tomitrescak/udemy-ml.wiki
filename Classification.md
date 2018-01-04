@@ -19,3 +19,7 @@
 <img width="996" alt="screen shot 2018-01-05 at 10 16 53 am" src="https://user-images.githubusercontent.com/2682705/34588539-a5af89d0-f201-11e7-92b2-834d27ae9194.png">
 
 <img width="859" alt="screen shot 2018-01-05 at 10 19 19 am" src="https://user-images.githubusercontent.com/2682705/34588591-ec4b3588-f201-11e7-9840-d1ef8cb99e16.png">
+
+# SVM - Support Vector Machines
+
+<img width="747" alt="screen shot 2018-01-05 at 10 54 59 am" src="https://user-images.githubusercontent.com/2682705/34589886-7462cb52-f207-11e7-8ddf-f753ce2d58fe.png">
