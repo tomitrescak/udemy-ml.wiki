@@ -11,3 +11,11 @@
 <img width="921" alt="screen shot 2017-12-20 at 11 48 09 am" src="https://user-images.githubusercontent.com/2682705/34185820-b152959e-e57b-11e7-93a0-2c031640e779.png">
 
 <img width="926" alt="screen shot 2017-12-20 at 11 50 10 am" src="https://user-images.githubusercontent.com/2682705/34185852-f4f8b9f4-e57b-11e7-9273-2c22124dad49.png">
+
+# k-Nearest Neighbours
+
+<img width="1044" alt="screen shot 2018-01-05 at 10 17 02 am" src="https://user-images.githubusercontent.com/2682705/34588532-a04dee14-f201-11e7-9194-e1d10233f162.png">
+
+<img width="996" alt="screen shot 2018-01-05 at 10 16 53 am" src="https://user-images.githubusercontent.com/2682705/34588539-a5af89d0-f201-11e7-92b2-834d27ae9194.png">
+
+<img width="859" alt="screen shot 2018-01-05 at 10 19 19 am" src="https://user-images.githubusercontent.com/2682705/34588591-ec4b3588-f201-11e7-9840-d1ef8cb99e16.png">
