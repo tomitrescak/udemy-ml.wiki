@@ -12,6 +12,8 @@
 
 <img width="926" alt="screen shot 2017-12-20 at 11 50 10 am" src="https://user-images.githubusercontent.com/2682705/34185852-f4f8b9f4-e57b-11e7-9273-2c22124dad49.png">
 
+
+
 # k-Nearest Neighbours
 
 <img width="1044" alt="screen shot 2018-01-05 at 10 17 02 am" src="https://user-images.githubusercontent.com/2682705/34588532-a04dee14-f201-11e7-9194-e1d10233f162.png">
@@ -23,3 +25,13 @@
 # SVM - Support Vector Machines
 
 <img width="747" alt="screen shot 2018-01-05 at 10 54 59 am" src="https://user-images.githubusercontent.com/2682705/34589886-7462cb52-f207-11e7-8ddf-f753ce2d58fe.png">
+
+<img width="991" alt="screen shot 2018-01-05 at 11 31 15 am" src="https://user-images.githubusercontent.com/2682705/34590598-fbd18052-f20b-11e7-9e9b-6d16fea40fae.png">
+
+## Mapping to a Higher Dimension
+
+<img width="963" alt="screen shot 2018-01-05 at 11 40 30 am" src="https://user-images.githubusercontent.com/2682705/34590822-52381c20-f20d-11e7-94b6-d678e49faa9d.png">
+
+<img width="787" alt="screen shot 2018-01-05 at 11 40 49 am" src="https://user-images.githubusercontent.com/2682705/34590823-52c0262e-f20d-11e7-8cd8-5004863e306a.png">
+
+## Kernels
