@@ -58,8 +58,11 @@
 
 ## Algorithm
 
-<img width="817" alt="screen shot 2018-01-05 at 1 30 54 pm" src="https://user-images.githubusercontent.com/2682705/34593084-b2a186e6-f21c-11e7-8962-3ff3ae4c08ca.png">
-<img width="838" alt="screen shot 2018-01-05 at 1 30 43 pm" src="https://user-images.githubusercontent.com/2682705/34593087-b39517a2-f21c-11e7-9599-121fd07f745e.png">
-<img width="844" alt="screen shot 2018-01-05 at 1 30 24 pm" src="https://user-images.githubusercontent.com/2682705/34593088-b3d930b8-f21c-11e7-80af-273c3f3aa748.png">
-<img width="845" alt="screen shot 2018-01-05 at 1 30 07 pm" src="https://user-images.githubusercontent.com/2682705/34593089-b43b0536-f21c-11e7-8f1b-28a85e3f8468.png">
 <img width="761" alt="screen shot 2018-01-05 at 1 29 46 pm" src="https://user-images.githubusercontent.com/2682705/34593091-b4ce2ce4-f21c-11e7-9342-9437daa0eb5f.png">
+<img width="845" alt="screen shot 2018-01-05 at 1 30 07 pm" src="https://user-images.githubusercontent.com/2682705/34593089-b43b0536-f21c-11e7-8f1b-28a85e3f8468.png">
+<img width="844" alt="screen shot 2018-01-05 at 1 30 24 pm" src="https://user-images.githubusercontent.com/2682705/34593088-b3d930b8-f21c-11e7-80af-273c3f3aa748.png">
+<img width="838" alt="screen shot 2018-01-05 at 1 30 43 pm" src="https://user-images.githubusercontent.com/2682705/34593087-b39517a2-f21c-11e7-9599-121fd07f745e.png">
+<img width="817" alt="screen shot 2018-01-05 at 1 30 54 pm" src="https://user-images.githubusercontent.com/2682705/34593084-b2a186e6-f21c-11e7-8962-3ff3ae4c08ca.png">
+
+
+
