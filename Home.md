@@ -14,4 +14,5 @@ np.set_printoptions(suppress=True, precision=2)
 
 1. [Dataset Preparations](DatasetPreparations)
 2. [Regression](Regression)
-2. [Classification](Classification)
+3. [Classification](Classification)
+    1. [Bayes Theorem](BayesTheorem)
