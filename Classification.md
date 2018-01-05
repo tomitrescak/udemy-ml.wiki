@@ -12,8 +12,6 @@
 
 <img width="926" alt="screen shot 2017-12-20 at 11 50 10 am" src="https://user-images.githubusercontent.com/2682705/34185852-f4f8b9f4-e57b-11e7-9273-2c22124dad49.png">
 
-
-
 # k-Nearest Neighbours
 
 <img width="1044" alt="screen shot 2018-01-05 at 10 17 02 am" src="https://user-images.githubusercontent.com/2682705/34588532-a04dee14-f201-11e7-9194-e1d10233f162.png">
@@ -30,8 +28,20 @@
 
 ## Mapping to a Higher Dimension
 
+**FROM**
+
 <img width="963" alt="screen shot 2018-01-05 at 11 40 30 am" src="https://user-images.githubusercontent.com/2682705/34590822-52381c20-f20d-11e7-94b6-d678e49faa9d.png">
 
+**TO**
+
 <img width="787" alt="screen shot 2018-01-05 at 11 40 49 am" src="https://user-images.githubusercontent.com/2682705/34590823-52c0262e-f20d-11e7-8cd8-5004863e306a.png">
+
+#### Multi-Dimensional Example
+
+<img width="943" alt="screen shot 2018-01-05 at 11 43 04 am" src="https://user-images.githubusercontent.com/2682705/34590946-28bfa312-f20e-11e7-868f-866e83d295e3.png">
+
+<img width="950" alt="screen shot 2018-01-05 at 11 43 42 am" src="https://user-images.githubusercontent.com/2682705/34590903-ca390324-f20d-11e7-86e2-f2d4559a1704.png">
+
+
 
 ## Kernels
