@@ -42,6 +42,12 @@
 
 <img width="950" alt="screen shot 2018-01-05 at 11 43 42 am" src="https://user-images.githubusercontent.com/2682705/34590903-ca390324-f20d-11e7-86e2-f2d4559a1704.png">
 
-
-
 ## Kernels
+
+## Intuition
+
+<img width="988" alt="screen shot 2018-01-05 at 11 57 59 am" src="https://user-images.githubusercontent.com/2682705/34591158-b568f394-f20f-11e7-9f2e-fb3b88b66442.png">
+
+## Types
+
+<img width="963" alt="screen shot 2018-01-05 at 12 04 32 pm" src="https://user-images.githubusercontent.com/2682705/34591326-9f3fc97a-f210-11e7-9564-b5cf0ba5ea13.png">
