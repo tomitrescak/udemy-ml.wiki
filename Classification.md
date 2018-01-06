@@ -64,5 +64,14 @@
 <img width="838" alt="screen shot 2018-01-05 at 1 30 43 pm" src="https://user-images.githubusercontent.com/2682705/34593087-b39517a2-f21c-11e7-9599-121fd07f745e.png">
 <img width="817" alt="screen shot 2018-01-05 at 1 30 54 pm" src="https://user-images.githubusercontent.com/2682705/34593084-b2a186e6-f21c-11e7-8962-3ff3ae4c08ca.png">
 
+# Decision Trees
+
+<img width="817" alt="screen shot 2018-01-06 at 4 43 08 pm" src="https://user-images.githubusercontent.com/2682705/34636996-b9c58d48-f300-11e7-8b0d-c4dfc6787f89.png">
+
+<img width="775" alt="screen shot 2018-01-06 at 4 44 07 pm" src="https://user-images.githubusercontent.com/2682705/34637003-d7b5c82c-f300-11e7-8a1c-9af595dc5bc6.png">
+
+# Decision - Random Forest
+
+<img width="1239" alt="screen shot 2018-01-06 at 6 41 25 pm" src="https://user-images.githubusercontent.com/2682705/34637775-424ad460-f311-11e7-8dac-38660b794c2c.png">
 
 
