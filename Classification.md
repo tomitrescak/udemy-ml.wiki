@@ -74,4 +74,8 @@
 
 <img width="1239" alt="screen shot 2018-01-06 at 6 41 25 pm" src="https://user-images.githubusercontent.com/2682705/34637775-424ad460-f311-11e7-8dac-38660b794c2c.png">
 
+# CAP Analysis
 
+<img width="1179" alt="screen shot 2018-01-07 at 7 37 39 pm" src="https://user-images.githubusercontent.com/2682705/34647856-76f6fd8e-f3e2-11e7-835a-4390fee6a4ab.png">
+
+<img width="1205" alt="screen shot 2018-01-07 at 7 35 14 pm" src="https://user-images.githubusercontent.com/2682705/34647857-77320ee2-f3e2-11e7-866f-b0d6c3505589.png">
